@@ -1,0 +1,10 @@
+[
+  { "id": 1, "titulo": "TypeScript Essencial", "tag": "Frontend", "duracao": "6h", "nivel": "Iniciante" },
+  { "id": 2, "titulo": "React do Zero ao Avançado", "tag": "Frontend", "duracao": "12h", "nivel": "Intermediário" },
+  { "id": 3, "titulo": "Node.js API com Express", "tag": "Backend", "duracao": "10h", "nivel": "Intermediário" },
+  { "id": 4, "titulo": "Acessibilidade na Prática", "tag": "UI/UX", "duracao": "4h", "nivel": "Iniciante" },
+  { "id": 5, "titulo": "Performance Web: Core Web", "tag": "Frontend", "duracao": "5h", "nivel": "Intermediário" },
+  { "id": 6, "titulo": "Arquitetura e Boas Práticas", "tag": "Engenharia", "duracao": "8h", "nivel": "Avançado" },
+  { "id": 7, "titulo": "Git e GitHub para Times", "tag": "Ferramentas", "duracao": "3h", "nivel": "Iniciante" },
+  { "id": 8, "titulo": "SQL para Devs", "tag": "Dados", "duracao": "7h", "nivel": "Iniciante" }
+]

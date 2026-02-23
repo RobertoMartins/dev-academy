@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catálogo de cursos da DevAcademy com foco em performance, acessibilidade e boas práticas."
+    />
+    <link rel="stylesheet" href="./src/css/estilo.css" />
+    <title>DevAcademy | Catálogo Inteligente</title>
+  </head>
+
+  <body>
+    <header class="main-nav">
+      <div class="nav-content">
+        <div class="logo">Dev<span>Academy</span></div>
+
+        <button
+          class="hamburger"
+          id="btnMenu"
+          aria-expanded="false"
+          aria-controls="menuLinks"
+          aria-label="Abrir menu"
+        >
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+
+        <nav class="nav-links" id="menuLinks" aria-label="Navegação principal">
+          <ul>
+            <li><a href="#catalogo">Cursos</a></li>
+            <li><a href="#sobre">Mentoria</a></li>
+            <li><a href="#contato">Comunidade</a></li>
+            <li><a href="#sobre">Entrar</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="catalogo-container" id="catalogo">
+      <section class="header-filter" aria-labelledby="tituloCatalogo">
+
+        <div class="filter-group">
+          <label class="sr-only" for="filterInput">Filtrar cursos</label>
+          <input
+            type="text"
+            id="filterInput"
+            placeholder="Buscar Tecnologias: Ex: React, Backend, TypeScript..."
+            inputmode="search"
+            autocomplete="off"
+            aria-label="Filtrar cursos por nome ou categoria"
+          />
+        </div>
+      </section>
+
+      <section class="results" aria-label="Resultados do catálogo">
+        <div
+          id="cursosGrid"
+          class="cursos-grid"
+          aria-live="polite"
+          aria-busy="true"
+        >
+          <p class="voltar">Carregando cursos...</p>
+        </div>
+      </section>
+    </main>
+    <footer id="contato" class="footer" aria-label="Rodapé">
+        <div class="infos-footer">
+          <div class="sobre">
+              <div class="logo">Dev<span>Academy</span></div>
+              <p>Acelerando carreiras tech com foco no que o mercado realmente pede.</p>
+          </div>
+          <div class="explorar">
+              <h3 class="title-footer">EXPLORAR</h3>
+              <p>Cursos</p>
+              <p>Mentoria</p>
+              <p>Comunidade</p>
+          </div>
+          <div class="newslatter">
+              <h3 class="title-footer">NEWSLATTER</h3>
+              <input class="input-email" type="email" placeholder="E-mail"><button class="btn-email">OK</button>
+          </div>
+        </div>
+        </footer>
+
+    <script type="module" src="./src/js/script.js"></script>
+  </body>
+</html>
